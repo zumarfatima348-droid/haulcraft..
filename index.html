@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HaulCraft | Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="logo">🚚 HaulCraft</div><div class="links"><a href="index.html">Home</a><a href="planner.html">Planner</a><a href="registration.html">Registration</a></div></nav>
+<section class="top1"><h1>Your Shifting Your Story</h1><p>Best truck service in Lahore Safe and fast shifting</p><br><button class="btn" onclick="alert('Welcome to HaulCraft!')">Welcome</button><a href="planner.html" class="btn2">Book Truck →</a></section>
+<p style="text-align:center;color:#064e3b;font-size:13px;margin-top:10px">planner requires javascript if javascript is disabled please contact our office</p>
+<div class="container">
+<div id="summaryBox" style="background:white;border:2px solid #a7f3d0;border-radius:12px;padding:15px;text-align:center"></div>
+<h2 style="text-align:center;margin-top:20px">Popular Trucks</h2>
+<div class="cards" id="homeCards"></div>
+</div>
+<script src="data.js"></script>
+<script>
+let hc=document.getElementById('homeCards');
+catalogue.slice(0,9).forEach(item=>{
+  hc.innerHTML+=`<div class="card"><img src="${item.img}" onerror="this.src='https://picsum.photos/seed/truck${item.id}/800/400'"><div class="in"><span class="badge">${item.category}</span><h3>${item.name}</h3><p>${item.desc}</p><p class="price">PKR ${item.price}</p></div></div>`;
+});
+let total=catalogue.length;
+let minP=catalogue[0].price;
+let maxP=catalogue[0].price;
+catalogue.forEach(i=>{if(i.price<minP)minP=i.price;if(i.price>maxP)maxP=i.price;});
+document.getElementById('summaryBox').innerHTML=`<b>Total Records:</b> ${total} &nbsp; | &nbsp; <b>Lowest Price:</b> PKR ${minP} &nbsp; | &nbsp; <b>Highest Price:</b> PKR ${maxP}`;
+</script>
+</body>
+</html>

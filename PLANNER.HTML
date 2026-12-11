@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HaulCraft | Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="logo">🚚 HaulCraft</div><div class="links"><a href="index.html">Home</a><a href="planner.html">Planner</a><a href="registration.html">Registration</a></div></nav>
+<div class="container">
+<h2 style="text-align:center">Truck Planner</h2>
+<div class="bar">
+<input id="search" placeholder="Search truck..." oninput="showData()">
+<select id="filter" onchange="showData()"><option value="All">All</option><option>Mini Trucks</option><option>Medium Trucks</option><option>Heavy Trucks</option></select>
+<select id="sort" onchange="showData()"><option value="none">Sort: None</option><option value="low">Price Low to High</option><option value="high">Price High to Low</option></select>
+<button class="btn" onclick="restore()">Restore</button>
+<button class="btn" onclick="clearPlanner()">Clear Planner</button>
+</div>
+<div class="cards2" id="plannerCards"></div>
+<div style="background:white;border:2px solid #a7f3d0;border-radius:12px;padding:20px;margin-top:20px">
+<h3>Your Planner</h3>
+<div id="cartList">Planner is empty</div>
+<p id="extraRule" style="font-weight:800;color:#059669"></p>
+<p><b>Subtotal:</b> <span id="subTotal">0.00</span></p>
+<p><b>Discount:</b> <span id="discount">0.00</span></p>
+<p><b>Service Charge:</b> <span id="service">0.00</span></p>
+<p style="font-size:20px"><b>Total:</b> PKR <span id="grandTotal">0.00</span></p>
+<input id="budget" type="number" placeholder="Enter budget" style="padding:12px;border:2px solid #a7f3d0;border-radius:10px;width:200px;margin-top:10px">
+<button class="btn" onclick="checkBudget()">Check Budget</button>
+<p id="budgetMsg" style="font-weight:800;margin-top:10px"></p>
+</div>
+</div>
+<script src="data.js"></script>
+<script src="planner.js"></script>
+</body>
+</html>

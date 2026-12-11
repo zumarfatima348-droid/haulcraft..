@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HaulCraft | Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="logo">🚚 HaulCraft</div><div class="links"><a href="index.html">Home</a><a href="planner.html">Planner</a><a href="registration.html">Registration</a></div></nav>
+<div class="container">
+<h2 style="text-align:center">Registration</h2>
+<form id="regForm" style="max-width:600px;margin:20px auto;background:white;padding:25px;border-radius:12px;border:2px solid #a7f3d0">
+<label>Full Name *</label>
+<input id="rName" placeholder="Your full name" style="width:100%;padding:12px;margin:8px 0;border:2px solid #a7f3d0;border-radius:10px">
+<label>Email *</label>
+<input id="rEmail" placeholder="example@mail.com" style="width:100%;padding:12px;margin:8px 0;border:2px solid #a7f3d0;border-radius:10px">
+<label>Phone *</label>
+<input id="rPhone" placeholder="03XX-XXXXXXX" style="width:100%;padding:12px;margin:8px 0;border:2px solid #a7f3d0;border-radius:10px">
+<label>Age *</label>
+<input id="rAge" type="number" placeholder="16 to 65" style="width:100%;padding:12px;margin:8px 0;border:2px solid #a7f3d0;border-radius:10px">
+<label>City</label>
+<select id="rCity" style="width:100%;padding:12px;margin:8px 0;border:2px solid #a7f3d0;border-radius:10px"><option>Lahore</option><option>Karachi</option><option>Islamabad</option><option>Faisalabad</option></select>
+<label>Shifting Date *</label>
+<input type="date" id="rDate" style="width:100%;padding:12px;margin:8px 0;border:2px solid #a7f3d0;border-radius:10px">
+<p><b>Gender *</b></p>
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+<p><b>Services *</b></p>
+<label><input type="checkbox" class="svc" value="Packing"> Packing</label><br>
+<label><input type="checkbox" class="svc" value="Loading"> Loading</label><br>
+<label><input type="checkbox" class="svc" value="Transport"> Transport</label>
+<p style="margin-top:15px"><b>Comments</b></p>
+<textarea id="rComments" rows="4" placeholder="Write comments... max 200 words" style="width:100%;padding:12px;border:2px solid #a7f3d0;border-radius:10px"></textarea>
+<p id="wordCount">Words: 0 / 200</p>
+<button class="btn" style="width:100%;margin-top:10px">Submit</button>
+<p id="regMsg"></p>
+</form>
+</div>
+<script src="registration.js"></script>
+</body>
+</html>
